@@ -2,6 +2,13 @@
 
 A full-stack web application for managing recruitment and training workflows with role-based access control.
 
+## Demo Video
+
+A walkthrough of the application demonstrating the workflow builder and project lifecycle
+
+Video Link:
+https://screenrec.com/share/eJIyOjp86Z
+
 ## Tech Stack
 
 ### Frontend
